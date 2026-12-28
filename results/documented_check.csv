@@ -1,0 +1,119 @@
+vintage,kind,series,note,found,other
+1999-11,history lost,RPI,early years missing,True,"history lost, level"
+1999-11,history lost,W875RX1,early years missing,True,"history lost, level"
+1999-11,level,RPI,1992 to 1996 dollars,True,"history lost, level"
+1999-11,level,W875RX1,1992 to 1996 dollars,True,"history lost, level"
+2000-01,history lost,CMRMTSPLx,observations before 1967,True,"history lost, level"
+2000-01,level,CMRMTSPLx,1992 to 1996 dollars,True,"history lost, level"
+2000-08,added,DDURRG3M086SBEA,no earlier data,True,added
+2000-08,added,DNDGRG3M086SBEA,no earlier data,True,added
+2000-08,added,DSERRG3M086SBEA,no earlier data,True,added
+2000-08,added,PCEPI,no earlier data,True,added
+2000-08,history gained,CMRMTSPLx,observations before 1967,True,history gained
+2001-05,added,ACOGNO,no earlier data,True,added
+2001-05,definition,AMDMNOx,SIC to NAICS splice,False,level
+2001-05,definition,AMDMUOx,SIC to NAICS splice,False,level
+2001-06,definition,ANDENOx,SIC to NAICS splice,False,level
+2001-06,definition,BUSINVx,SIC to NAICS splice,False,level
+2001-06,definition,ISRATIOx,SIC to NAICS splice,False,level
+2001-06,definition,RETAILx,SIC to NAICS splice,False,level
+2001-09,definition,CMRMTSPLx,SIC to NAICS splice,False,level
+2001-12,history gained,BUSLOANS,observations before 1973,True,history gained
+2001-12,history gained,INVEST,observations before 1973,True,history gained
+2001-12,history gained,REALLN,observations before 1973,True,history gained
+2002-05,definition,BUSINVx,semiconductors excluded,False,level
+2002-05,definition,ISRATIOx,semiconductors excluded,False,
+2002-12,added,IPB51222S,no earlier data,True,added
+2002-12,added,IPBUSEQ,no earlier data,True,added
+2002-12,added,IPDCONGD,no earlier data,True,added
+2002-12,added,IPDMAT,no earlier data,True,added
+2002-12,added,IPFUELS,no earlier data,True,added
+2002-12,added,IPNCONGD,no earlier data,True,added
+2002-12,added,IPNMAT,no earlier data,True,added
+2002-12,level,INDPRO,base year 1992 to 1997,True,level
+2002-12,level,IPCONGD,base year 1992 to 1997,True,"level, definition"
+2002-12,level,IPFINAL,base year 1992 to 1997,True,"level, definition"
+2002-12,level,IPFPNSS,base year 1992 to 1997,True,"level, definition"
+2002-12,level,IPMANSICS,base year 1992 to 1997,True,level
+2002-12,level,IPMAT,base year 1992 to 1997,True,level
+2003-06,added,USTPU,no earlier data,True,added
+2003-08,definition,BUSINVx,semiconductors included again,False,level
+2003-08,definition,ISRATIOx,semiconductors included again,False,
+2003-12,history lost,CONSPI,2003 comprehensive revision,True,history lost
+2003-12,history lost,DDURRG3M086SBEA,2003 comprehensive revision,True,"history lost, level"
+2003-12,history lost,DNDGRG3M086SBEA,2003 comprehensive revision,True,"history lost, level"
+2003-12,history lost,DSERRG3M086SBEA,2003 comprehensive revision,True,"history lost, level"
+2003-12,history lost,PCEPI,2003 comprehensive revision,True,"history lost, level"
+2003-12,history lost,RPI,2003 comprehensive revision,True,"history lost, level"
+2003-12,history lost,W875RX1,2003 comprehensive revision,True,"history lost, level"
+2003-12,level,DDURRG3M086SBEA,1996 to 2000 dollars,True,"history lost, level"
+2003-12,level,DNDGRG3M086SBEA,1996 to 2000 dollars,True,"history lost, level"
+2003-12,level,DSERRG3M086SBEA,1996 to 2000 dollars,True,"history lost, level"
+2003-12,level,PCEPI,1996 to 2000 dollars,True,"history lost, level"
+2003-12,level,RPI,1996 to 2000 dollars,True,"history lost, level"
+2003-12,level,W875RX1,1996 to 2000 dollars,True,"history lost, level"
+2004-01,added,DPCERA3M086SBEA,no earlier data,True,added
+2004-01,level,CMRMTSPLx,1996 to 2000 dollars,False,
+2005-11,level,INDPRO,base year 1997 to 2002,True,level
+2005-11,level,IPB51222S,base year 1997 to 2002,True,level
+2005-11,level,IPBUSEQ,base year 1997 to 2002,True,level
+2005-11,level,IPCONGD,base year 1997 to 2002,True,level
+2005-11,level,IPDCONGD,base year 1997 to 2002,True,level
+2005-11,level,IPDMAT,base year 1997 to 2002,True,level
+2005-11,level,IPFINAL,base year 1997 to 2002,True,level
+2005-11,level,IPFPNSS,base year 1997 to 2002,True,level
+2005-11,level,IPFUELS,base year 1997 to 2002,True,level
+2005-11,level,IPMANSICS,base year 1997 to 2002,True,level
+2005-11,level,IPMAT,base year 1997 to 2002,True,level
+2005-11,level,IPNCONGD,base year 1997 to 2002,True,level
+2005-11,level,IPNMAT,base year 1997 to 2002,True,level
+2009-08,level,CMRMTSPLx,2000 to 2005 dollars,True,level
+2009-08,level,DDURRG3M086SBEA,2000 to 2005 dollars,True,level
+2009-08,level,DNDGRG3M086SBEA,2000 to 2005 dollars,True,level
+2009-08,level,DPCERA3M086SBEA,2000 to 2005 dollars,True,level
+2009-08,level,DSERRG3M086SBEA,2000 to 2005 dollars,True,level
+2009-08,level,PCEPI,2000 to 2005 dollars,True,level
+2009-08,level,RPI,2000 to 2005 dollars,True,level
+2009-08,level,W875RX1,2000 to 2005 dollars,True,level
+2010-06,level,INDPRO,base year 2002 to 2007,True,level
+2010-06,level,IPB51222S,base year 2002 to 2007,True,level
+2010-06,level,IPBUSEQ,base year 2002 to 2007,True,level
+2010-06,level,IPCONGD,base year 2002 to 2007,True,level
+2010-06,level,IPDCONGD,base year 2002 to 2007,True,level
+2010-06,level,IPDMAT,base year 2002 to 2007,True,level
+2010-06,level,IPFINAL,base year 2002 to 2007,True,level
+2010-06,level,IPFPNSS,base year 2002 to 2007,True,level
+2010-06,level,IPFUELS,base year 2002 to 2007,True,level
+2010-06,level,IPMANSICS,base year 2002 to 2007,True,level
+2010-06,level,IPMAT,base year 2002 to 2007,True,level
+2010-06,level,IPNCONGD,base year 2002 to 2007,True,level
+2010-06,level,IPNMAT,base year 2002 to 2007,True,level
+2013-08,level,CMRMTSPLx,2005 to 2009 dollars,True,level
+2013-08,level,DDURRG3M086SBEA,2005 to 2009 dollars,True,level
+2013-08,level,DNDGRG3M086SBEA,2005 to 2009 dollars,True,level
+2013-08,level,DPCERA3M086SBEA,2005 to 2009 dollars,True,level
+2013-08,level,DSERRG3M086SBEA,2005 to 2009 dollars,True,level
+2013-08,level,PCEPI,2005 to 2009 dollars,True,level
+2013-08,level,RPI,2005 to 2009 dollars,True,level
+2013-08,level,W875RX1,2005 to 2009 dollars,True,level
+2015-01,added,HWI,no earlier data,True,added
+2015-01,added,HWIURATIO,no earlier data,True,added
+2015-01,level,CLAIMSx,thousands to number of claims,False,seasonality
+2015-01,removed,VXOCLSx,,True,removed
+2015-01,replaced,CUSR0000SA0L2,"not seasonally adjusted, by mistake",True,replaced
+2015-01,replaced,CUSR0000SAD,"not seasonally adjusted, by mistake",True,replaced
+2015-01,seasonality,CLAIMSx,"not seasonally adjusted, by mistake",True,seasonality
+2015-08,seasonality,CLAIMSx,mistake corrected,True,seasonality
+2015-09,added,VXOCLSx,,True,added
+2016-03,replaced,PPICRM,new BLS series,True,replaced
+2016-03,replaced,PPIFCG,new BLS series,True,replaced
+2016-03,replaced,PPIFGS,new BLS series,True,replaced
+2016-03,replaced,PPIITM,new BLS series,True,replaced
+2017-04,replaced,CUUR0000SA0L2,mistake corrected,True,replaced
+2017-04,replaced,CUUR0000SAD,mistake corrected,True,replaced
+2017-09,definition,HWI,now from JOLTS,True,"level, definition"
+2017-09,definition,HWIURATIO,now from JOLTS,True,"level, definition"
+2020-01,replaced,AMBSL,discontinued,True,replaced
+2020-04,replaced,TWEXMMTH,discontinued,True,replaced
+2021-08,removed,MZMSL,discontinued,True,removed
+2021-12,replaced,VXOCLSx,discontinued,True,replaced

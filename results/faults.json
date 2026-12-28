@@ -1,0 +1,13 @@
+{
+ "found": {
+  "Decimal point moved in the newest value": "146 of 150",
+  "Newest value from another series": "130 of 150",
+  "Unit changed for the whole series": "149 of 150",
+  "Newest value not updated": "101 of 150",
+  "One month missing inside": "150 of 150",
+  "Early history cut off": "150 of 150",
+  "Seasonal adjustment missing": "145 of 150"
+ },
+ "clean_series_checked": 1050,
+ "clean_and_quiet": 1047
+}

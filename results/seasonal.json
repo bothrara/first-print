@@ -1,0 +1,51 @@
+{
+ "Payroll employment": {
+  "official_typical_move": 0.142,
+  "not_adjusted": 0.432,
+  "season_only": 0.037,
+  "with_calendar": 0.037,
+  "correlation": 0.995
+ },
+ "Retail sales": {
+  "official_typical_move": 0.642,
+  "not_adjusted": 3.434,
+  "season_only": 1.19,
+  "with_calendar": 0.308,
+  "correlation": 0.951
+ },
+ "Retail sales, building supplies": {
+  "official_typical_move": 0.975,
+  "not_adjusted": 6.651,
+  "season_only": 3.1,
+  "with_calendar": 0.714,
+  "correlation": 0.884
+ },
+ "Housing starts": {
+  "official_typical_move": 4.913,
+  "not_adjusted": 4.867,
+  "season_only": 2.255,
+  "with_calendar": 1.908,
+  "correlation": 0.893
+ },
+ "Consumer prices": {
+  "official_typical_move": 0.225,
+  "not_adjusted": 0.14,
+  "season_only": 0.068,
+  "with_calendar": 0.075,
+  "correlation": 0.896
+ },
+ "New orders, durable goods": {
+  "official_typical_move": 2.089,
+  "not_adjusted": 7.368,
+  "season_only": 1.768,
+  "with_calendar": 1.26,
+  "correlation": 0.894
+ },
+ "Unemployment rate": {
+  "official_typical_move": 0.1,
+  "not_adjusted": 0.2,
+  "season_only": 0.051,
+  "with_calendar": 0.051,
+  "correlation": 0.988
+ }
+}

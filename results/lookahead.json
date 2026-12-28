@@ -1,0 +1,110 @@
+{
+ "all months": {
+  "Capacity use": {
+   "months": 282,
+   "explained_percent": {
+    "today": -0.1,
+    "lag": -12.3,
+    "known": -18.9
+   },
+   "overstated": 18.8,
+   "range": [
+    -10.5,
+    38.9
+   ]
+  },
+  "Industrial production": {
+   "months": 282,
+   "explained_percent": {
+    "today": 6.2,
+    "lag": -7.6,
+    "known": -13.5
+   },
+   "overstated": 19.7,
+   "range": [
+    -8.5,
+    39.3
+   ]
+  },
+  "Payroll employment": {
+   "months": 282,
+   "explained_percent": {
+    "today": 6.5,
+    "lag": -1.5,
+    "known": -0.7
+   },
+   "overstated": 7.2,
+   "range": [
+    -2.3,
+    24.3
+   ]
+  },
+  "Unemployment rate": {
+   "months": 280,
+   "explained_percent": {
+    "today": 5.9,
+    "lag": -3.1,
+    "known": -1.2
+   },
+   "overstated": 7.1,
+   "range": [
+    -1.3,
+    21.3
+   ]
+  }
+ },
+ "without 2020": {
+  "Capacity use": {
+   "months": 269,
+   "explained_percent": {
+    "today": 5.9,
+    "lag": -1.3,
+    "known": 7.7
+   },
+   "overstated": -1.8,
+   "range": [
+    -20.6,
+    7.6
+   ]
+  },
+  "Industrial production": {
+   "months": 269,
+   "explained_percent": {
+    "today": 18.9,
+    "lag": 12.5,
+    "known": 16.6
+   },
+   "overstated": 2.3,
+   "range": [
+    -22.7,
+    10.6
+   ]
+  },
+  "Payroll employment": {
+   "months": 269,
+   "explained_percent": {
+    "today": 46.4,
+    "lag": 46.4,
+    "known": 39.5
+   },
+   "overstated": 6.9,
+   "range": [
+    -17.2,
+    16.3
+   ]
+  },
+  "Unemployment rate": {
+   "months": 267,
+   "explained_percent": {
+    "today": 29.9,
+    "lag": 22.8,
+    "known": 18.3
+   },
+   "overstated": 11.6,
+   "range": [
+    1.6,
+    18.9
+   ]
+  }
+ }
+}

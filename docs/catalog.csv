@@ -1,0 +1,145 @@
+series,description,group,transform,in_use,first_vintage,months,delay_months,longest_delay,revised_after_1,revised_after_12,values_per_month,season_left
+AAA,Moodys Seasoned Aaa Corporate Bond Yield,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.12
+AAAFFM,Moodys Aaa Corporate Bond Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.1
+ACOGNO,New Orders for Consumer Goods,"consumption, orders, inventories",growth,True,2001-05,416,2.0,3,0.18,0.81,11.7,0.0
+AMBSL,,,,False,1999-08,731,1.0,1,,,5.1,
+AMDMNOx,New Orders for Durable Goods,"consumption, orders, inventories",growth,True,1999-08,814,1.0,2,0.17,0.83,14.0,0.0
+AMDMUOx,Unfilled Orders for Durable Goods,"consumption, orders, inventories",growth,True,1999-08,814,1.0,2,0.09,1.55,14.0,0.0
+ANDENOx,New Orders for Nondefense Capital Goods,"consumption, orders, inventories",growth,True,1999-08,705,1.0,2,0.18,0.55,12.8,0.0
+AWHMAN,Avg Weekly Hours :  Manufacturing,labor market,level,True,1999-08,814,1.0,2,0.0,1.0,2.5,0.0
+AWOTMAN,Avg Weekly Overtime Hours :  Manufacturing,labor market,difference,True,1999-08,814,1.0,2,0.0,0.0,2.5,0.0
+BAA,Moodys Seasoned Baa Corporate Bond Yield,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.1
+BAAFFM,Moody's Baa Corporate Bond Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.05
+BOGMBASE,Monetary Base,money and credit,change of growth,True,2020-01,814,1.0,1,0.0,0.0,3.0,0.09
+BUSINVx,Total Business Inventories,"consumption, orders, inventories",growth,True,1999-08,813,2.0,3,0.13,1.39,25.8,0.0
+BUSLOANS,Commercial and Industrial Loans,money and credit,change of growth,True,1999-08,814,1.0,1,0.08,0.6,34.9,0.0
+CE16OV,Civilian Employment,labor market,growth,True,1999-08,813,1.0,2,0.0,0.13,2.9,0.0
+CES0600000007,Avg Weekly Hours :  Goods-Producing,labor market,level,True,1999-08,814,1.0,2,0.0,1.0,2.9,0.0
+CES0600000008,Avg Hourly Earnings :  Goods-Producing,labor market,change of growth,True,1999-08,814,1.0,2,0.21,0.29,4.1,0.02
+CES1021000001,All Employees:  Mining and Logging:  Mining,labor market,growth,True,1999-08,814,1.0,2,0.47,4.66,4.9,0.0
+CES2000000008,Avg Hourly Earnings :  Construction,labor market,change of growth,True,1999-08,814,1.0,2,0.23,0.35,3.9,0.02
+CES3000000008,Avg Hourly Earnings :  Manufacturing,labor market,change of growth,True,1999-08,814,1.0,2,0.3,0.42,4.3,0.0
+CLAIMSx,Initial Claims,labor market,growth,True,1999-08,814,1.0,1,0.0,0.4,5.7,0.0
+CLF16OV,Civilian Labor Force,labor market,growth,True,1999-08,813,1.0,2,0.0,0.15,3.0,0.0
+CMRMTSPLx,Real Manu.  and Trade Industries Sales,"consumption, orders, inventories",growth,True,1999-08,813,2.0,4,0.09,0.99,10.9,0.0
+COMPAPFFx,3-Month Commercial Paper Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,813,1.0,2,0.0,0.0,1.1,0.08
+CONSPI,Nonrevolving consumer credit to Personal Income,money and credit,difference,True,1999-08,813,2.0,3,0.0,0.01,20.1,0.0
+CP3Mx,3-Month AA Financial Commercial Paper Rate,interest and exchange rates,difference,True,1999-08,813,1.0,2,0.0,0.0,1.0,0.0
+CPIAPPSL,CPI : Apparel,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.61,2.7,0.0
+CPIAUCSL,CPI : All Items,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.16,2.9,0.0
+CPIMEDSL,CPI : Medical Care,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.11,2.8,0.0
+CPITRNSL,CPI : Transportation,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.47,3.0,0.0
+CPIULFSL,CPI : All Items Less Food,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.16,2.7,0.0
+CUMFNS,Capacity Utilization:  Manufacturing,output and income,difference,True,1999-08,814,1.0,3,0.39,1.69,20.3,0.0
+CUSR0000SA0L2,CPI : All items less shelter,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.2,3.3,0.0
+CUSR0000SA0L5,CPI : All items less medical care,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.16,2.8,0.0
+CUSR0000SAC,CPI : Commodities,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.36,2.8,0.0
+CUSR0000SAD,CPI : Durables,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.6,3.2,0.0
+CUSR0000SAS,CPI : Services,prices,change of growth,True,1999-08,813,1.0,2,0.0,0.08,2.7,0.0
+CUUR0000SA0L2,,,,False,2015-01,698,1.0,1,,,1.0,
+CUUR0000SAD,,,,False,2015-01,698,1.0,1,,,1.0,
+DDURRG3M086SBEA,Personal Cons.  Exp:  Durable goods,prices,change of growth,True,2000-08,814,1.0,3,0.04,1.45,10.2,0.02
+DMANEMP,All Employees:  Durable goods,labor market,growth,True,1999-08,814,1.0,2,0.27,1.2,4.9,0.0
+DNDGRG3M086SBEA,Personal Cons.  Exp:  Nondurable goods,prices,change of growth,True,2000-08,814,1.0,3,0.01,0.46,10.2,0.0
+DPCERA3M086SBEA,Real personal consumption expenditures,"consumption, orders, inventories",growth,True,2004-01,814,1.0,3,0.26,1.85,8.6,0.0
+DSERRG3M086SBEA,Personal Cons.  Exp:  Services,prices,change of growth,True,2000-08,814,1.0,3,0.09,0.9,11.7,0.0
+DTCOLNVHFNM,Consumer Motor Vehicle Loans Outstanding,money and credit,change of growth,True,1999-08,813,2.0,3,0.03,0.34,2.7,0.03
+DTCTHFNM,Total Consumer Loans and Leases Outstanding,money and credit,change of growth,True,1999-08,813,2.0,3,0.1,0.56,3.7,0.12
+EXCAUSx,Canada / U.S. Foreign Exchange Rate,interest and exchange rates,growth,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+EXJPUSx,Japan / U.S. Foreign Exchange Rate,interest and exchange rates,growth,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.06
+EXSZUSx,Switzerland / U.S. Foreign Exchange Rate,interest and exchange rates,growth,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.04
+EXUSUKx,U.S. / U.K. Foreign Exchange Rate,interest and exchange rates,growth,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+FEDFUNDS,Effective Federal Funds Rate,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.1,0.03
+GS1,1-Year Treasury Rate,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+GS10,10-Year Treasury Rate,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.05
+GS5,5-Year Treasury Rate,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.05
+HOUST,Housing Starts:  Total New Privately Owned,housing,log,True,1999-08,814,1.0,4,0.28,0.37,2.9,0.0
+HOUSTMW,"Housing Starts, Midwest",housing,log,True,1999-08,814,1.0,4,0.34,0.43,2.7,0.03
+HOUSTNE,"Housing Starts, Northeast",housing,log,True,1999-08,814,1.0,4,0.48,0.5,2.7,0.1
+HOUSTS,"Housing Starts, South",housing,log,True,1999-08,814,1.0,4,0.27,0.34,2.9,0.0
+HOUSTW,"Housing Starts, West",housing,log,True,1999-08,814,1.0,4,0.34,0.36,2.8,0.0
+HWI,Help-Wanted Index for United States,labor market,difference,True,2015-01,813,2.0,17,0.0,0.49,3.5,0.0
+HWIURATIO,Ratio of Help Wanted/No.  Unemployed,labor market,difference,True,2015-01,812,2.0,17,0.0,0.33,4.3,0.0
+INDPRO,IP Index,output and income,growth,True,1999-08,814,1.0,3,0.37,1.83,23.0,0.0
+INVEST,Securities in Bank Credit at All Commercial Banks,money and credit,change of growth,True,1999-08,814,1.0,1,0.05,0.27,36.1,0.0
+IPB51222S,,,,True,2002-12,814,1.0,3,,,19.6,0.0
+IPBUSEQ,IP: Business Equipment,output and income,growth,True,2002-12,814,1.0,3,0.52,3.18,22.0,0.0
+IPCONGD,IP: Consumer Goods,output and income,growth,True,1999-08,814,1.0,3,0.45,2.57,23.2,0.0
+IPDCONGD,IP: Durable Consumer Goods,output and income,growth,True,2002-12,814,1.0,3,0.44,2.01,22.0,0.0
+IPDMAT,IP: Durable Materials,output and income,growth,True,2002-12,814,1.0,3,0.42,2.56,22.0,0.0
+IPFINAL,IP: Final Products (Market Group),output and income,growth,True,1999-08,814,1.0,3,0.47,2.57,23.2,0.0
+IPFPNSS,IP: Final Products and Nonindustrial Supplies,output and income,growth,True,1999-08,814,1.0,3,0.48,2.88,23.2,0.0
+IPFUELS,IP: Fuels,output and income,growth,True,2002-12,814,1.0,3,0.33,2.0,20.6,0.0
+IPMANSICS,IP: Manufacturing (SIC),output and income,growth,True,1999-08,814,1.0,3,0.36,1.73,22.9,0.0
+IPMAT,IP: Materials,output and income,growth,True,1999-08,814,1.0,3,0.41,2.2,23.2,0.0
+IPNCONGD,IP: Nondurable Consumer Goods,output and income,growth,True,2002-12,814,1.0,3,0.59,2.27,21.4,0.0
+IPNMAT,IP: Nondurable Materials,output and income,growth,True,2002-12,814,1.0,3,0.77,2.22,21.4,0.0
+ISRATIOx,Total Business:  Inventories to Sales Ratio,"consumption, orders, inventories",difference,True,1999-08,813,2.0,3,0.0,1.0,5.0,0.0
+M1SL,M1 Money Stock,money and credit,change of growth,True,1999-08,814,1.0,1,0.01,0.48,11.4,0.0
+M2REAL,Real M2 Money Stock,money and credit,growth,True,1999-08,813,1.0,2,0.01,0.58,24.2,0.0
+M2SL,M2 Money Stock,money and credit,change of growth,True,1999-08,814,1.0,1,0.01,0.37,24.6,0.0
+MANEMP,All Employees:  Manufacturing,labor market,growth,True,1999-08,814,1.0,2,0.26,1.41,5.0,0.0
+MZMSL,,,,False,1999-08,745,1.0,6,,,19.5,
+NAPM,,,,False,2015-01,688,1.0,1,,,1.1,
+NAPMEI,,,,False,2015-01,688,1.0,1,,,1.1,
+NAPMII,,,,False,2015-01,688,1.0,1,,,1.0,
+NAPMNOI,,,,False,2015-01,688,1.0,1,,,1.1,
+NAPMPI,,,,False,2015-01,688,1.0,1,,,1.2,
+NAPMPRI,,,,False,2015-01,688,1.0,1,,,1.0,
+NAPMSDI,,,,False,2015-01,688,1.0,1,,,1.1,
+NDMANEMP,All Employees:  Nondurable goods,labor market,growth,True,1999-08,814,1.0,2,0.45,3.57,4.4,0.0
+NONBORRES,Reserves Of Depository Institutions,money and credit,change of percent change,True,1999-08,814,1.0,2,0.0,0.0,4.1,0.06
+NONREVSL,Total Nonrevolving Credit,money and credit,change of growth,True,1999-08,813,2.0,3,0.13,0.71,13.2,0.0
+OILPRICEx,"Crude Oil, spliced WTI and Cushing",prices,change of growth,True,1999-08,814,1.0,2,0.0,0.0,1.0,0.0
+PAYEMS,All Employees:  Total nonfarm,labor market,growth,True,1999-08,814,1.0,2,0.18,1.16,8.8,0.0
+PCEPI,Personal Cons.  Expend.:  Chain Index,prices,change of growth,True,2000-08,814,1.0,3,0.08,0.63,9.9,0.0
+PERMIT,New Private Housing Permits (SAAR),housing,log,True,1999-08,802,1.0,4,0.0,0.59,2.6,0.0
+PERMITMW,"New Private Housing Permits, Midwest (SAAR)",housing,log,True,1999-08,802,1.0,4,0.0,0.37,2.4,0.0
+PERMITNE,"New Private Housing Permits, Northeast (SAAR)",housing,log,True,1999-08,802,1.0,4,0.0,0.34,2.4,0.0
+PERMITS,"New Private Housing Permits, South (SAAR)",housing,log,True,1999-08,802,1.0,4,0.0,0.5,2.6,0.0
+PERMITW,"New Private Housing Permits, West (SAAR)",housing,log,True,1999-08,802,1.0,4,0.0,0.27,2.5,0.0
+PPICMM,PPI: Metals and metal products:,prices,change of growth,True,1999-08,814,1.0,3,0.0,0.42,1.5,0.0
+PPICRM,,,,False,1999-08,684,1.0,2,,,2.5,
+PPIFCG,,,,False,1999-08,684,1.0,2,,,2.3,
+PPIFGS,,,,False,1999-08,684,1.0,2,,,2.3,
+PPIITM,,,,False,1999-08,684,1.0,2,,,2.1,
+REALLN,Real Estate Loans at All Commercial Banks,money and credit,change of growth,True,1999-08,814,1.0,1,0.02,0.18,36.2,0.0
+RETAILx,Retail and Food Services Sales,"consumption, orders, inventories",growth,True,1999-08,814,1.0,2,0.31,0.71,11.6,0.0
+RPI,Real Personal Income,output and income,growth,True,1999-08,814,1.0,3,0.22,2.94,13.2,0.01
+SRVPRD,All Employees:  Service-Providing Industries,labor market,growth,True,1999-08,814,1.0,2,0.18,1.06,8.4,0.0
+SandP_500,S&Ps Common Stock Price Index: Composite,stock market,growth,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.02
+SandP_PE_ratio,S&Ps Composite Common Stock: Price-Earnings Ratio,stock market,growth,True,1999-08,814,4.0,7,0.0,0.0,1.3,0.01
+SandP_div_yield,S&Ps Composite Common Stock: Dividend Yield,stock market,difference,True,1999-08,813,2.0,8,0.0,0.0,1.0,0.02
+SandP_indust,,,,False,1999-08,671,1.0,1,,,1.0,
+T10YFFM,10-Year Treasury C Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.06
+T1YFFM,1-Year Treasury C Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+T5YFFM,5-Year Treasury C Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.04
+TB3MS,3-Month Treasury Bill:,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+TB3SMFFM,3-Month Treasury C Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.01
+TB6MS,6-Month Treasury Bill:,interest and exchange rates,difference,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+TB6SMFFM,6-Month Treasury C Minus FEDFUNDS,interest and exchange rates,level,True,1999-08,814,1.0,1,0.0,0.0,1.0,0.0
+TOTRESNS,Total Reserves of Depository Institutions,money and credit,change of growth,True,1999-08,814,1.0,2,0.0,0.0,3.1,0.09
+TWEXAFEGSMTHx,Trade Weighted U.S. Dollar Index,interest and exchange rates,growth,True,2020-04,646,1.0,1,0.0,0.04,1.9,0.01
+TWEXMMTH,,,,False,1999-08,564,1.0,3,,,6.0,
+UEMP15OV,Civilians Unemployed - 15 Weeks & Over,labor market,growth,True,1999-08,813,1.0,2,0.0,0.1,2.9,0.03
+UEMP15T26,Civilians Unemployed for 15-26 Weeks,labor market,growth,True,1999-08,813,1.0,2,0.0,0.18,2.9,0.09
+UEMP27OV,Civilians Unemployed for 27 Weeks and Over,labor market,growth,True,1999-08,813,1.0,2,0.0,0.11,2.9,0.0
+UEMP5TO14,Civilians Unemployed for 5-14 Weeks,labor market,growth,True,1999-08,813,1.0,2,0.0,0.14,2.9,0.0
+UEMPLT5,Civilians Unemployed - Less Than 5 Weeks,labor market,growth,True,1999-08,813,1.0,2,0.0,0.13,2.9,0.0
+UEMPMEAN,Average Duration of Unemployment (Weeks),labor market,difference,True,1999-08,813,1.0,2,0.0,0.25,2.2,0.0
+UMCSENTx,Consumer Sentiment Index,"consumption, orders, inventories",difference,True,1999-08,660,1.0,7,0.0,0.0,1.0,0.05
+UNRATE,Civilian Unemployment Rate,labor market,difference,True,1999-08,813,1.0,2,0.0,0.0,1.4,0.0
+USCONS,All Employees:  Construction,labor market,growth,True,1999-08,814,1.0,2,0.21,1.48,4.2,0.0
+USFIRE,All Employees:  Financial Activities,labor market,growth,True,1999-08,814,1.0,2,0.26,2.65,5.1,0.0
+USGOOD,All Employees:  Goods-Producing Industries,labor market,growth,True,1999-08,814,1.0,2,0.2,1.68,5.5,0.0
+USGOVT,All Employees:  Government,labor market,growth,True,1999-08,814,1.0,2,0.5,1.33,4.2,0.02
+USTPU,"All Employees:  Trade, Transportation & Utilities",labor market,growth,True,2003-06,814,1.0,2,0.28,2.36,5.8,0.0
+USTRADE,All Employees:  Retail Trade,labor market,growth,True,1999-08,814,1.0,2,0.33,3.04,7.4,0.0
+USWTRADE,All Employees:  Wholesale Trade,labor market,growth,True,1999-08,814,1.0,2,0.33,3.87,5.8,0.0
+VIXCLSx,VIX,stock market,level,True,2021-12,772,1.0,1,0.0,0.0,1.0,0.04
+VXOCLSx,,,,False,1999-08,710,1.0,3,,,1.9,
+W875RX1,Real personal income ex transfer receipts,output and income,growth,True,1999-08,814,1.0,3,0.21,3.08,11.3,0.0
+WPSFD49207,PPI: Finished Goods,prices,change of growth,True,2016-03,814,1.0,3,0.0,0.3,1.9,0.0
+WPSFD49502,PPI: Finished Consumer Goods,prices,change of growth,True,2016-03,814,1.0,3,0.0,0.3,2.0,0.0
+WPSID61,PPI: Intermediate Materials,prices,change of growth,True,2016-03,814,1.0,3,0.0,0.29,1.9,0.0
+WPSID62,PPI: Crude Materials,prices,change of growth,True,2016-03,814,1.0,3,0.0,0.3,2.0,0.0

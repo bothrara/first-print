@@ -1,0 +1,413 @@
+vintage,series,kind,detail
+1999-11,RPI,history lost,"456 early months gone, starts 1997-01"
+1999-11,RPI,level,all values times 1.132
+1999-11,W875RX1,history lost,"396 early months gone, starts 1992-01"
+1999-11,W875RX1,level,all values times 1.154
+1999-12,RPI,history gained,"456 early months new, starts 1959-01"
+1999-12,W875RX1,history gained,"300 early months new, starts 1967-01"
+2000-01,CMRMTSPLx,history lost,"96 early months gone, starts 1967-01"
+2000-01,CMRMTSPLx,level,all values times 1.048
+2000-04,GS1,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2000-04,HOUSTS,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2000-06,DMANEMP,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2000-08,DDURRG3M086SBEA,added,
+2000-08,DNDGRG3M086SBEA,added,
+2000-08,DSERRG3M086SBEA,added,
+2000-08,PCEPI,added,
+2000-08,CMRMTSPLx,history gained,"96 early months new, starts 1959-01"
+2000-11,BAAFFM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2000-11,DMANEMP,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2001-03,M1SL,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2001-05,ACOGNO,added,
+2001-05,AMDMNOx,level,all values times 0.9787
+2001-05,AMDMUOx,level,all values times 0.9663
+2001-06,ANDENOx,level,all values times 1.173
+2001-06,BAA,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2001-06,BUSINVx,level,all values times 0.9801
+2001-06,ISRATIOx,level,all values times 1.033
+2001-06,RETAILx,level,all values times 1.058
+2001-09,BAAFFM,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2001-09,CMRMTSPLx,level,all values times 0.9569
+2001-09,NONREVSL,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2001-09,PERMIT,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2001-10,NONBORRES,spike,2001-09 moved 13 times the usual step
+2001-10,PCEPI,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2001-10,TOTRESNS,spike,2001-09 moved 13 times the usual step
+2001-11,HOUSTS,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2001-12,BUSLOANS,history gained,"168 early months new, starts 1959-01"
+2001-12,INVEST,history gained,"168 early months new, starts 1959-01"
+2001-12,REALLN,history gained,"168 early months new, starts 1959-01"
+2002-05,AMDMNOx,level,all values times 0.9759
+2002-05,AMDMUOx,level,all values times 0.9873
+2002-05,BUSINVx,level,all values times 0.9952
+2002-06,AMDMNOx,level,all values times 1.025
+2002-12,IPB51222S,added,
+2002-12,IPBUSEQ,added,
+2002-12,IPDCONGD,added,
+2002-12,IPDMAT,added,
+2002-12,IPFUELS,added,
+2002-12,IPNCONGD,added,
+2002-12,IPNMAT,added,
+2002-12,INDPRO,level,all values times 0.7952
+2002-12,IPCONGD,level,all values times 0.8618
+2002-12,IPCONGD,definition,"growth of settled history changed, correlation 0.90"
+2002-12,IPFINAL,level,all values times 0.7917
+2002-12,IPFINAL,definition,"growth of settled history changed, correlation 0.89"
+2002-12,IPFPNSS,level,all values times 0.7882
+2002-12,IPFPNSS,definition,"growth of settled history changed, correlation 0.90"
+2002-12,IPMANSICS,level,all values times 0.7795
+2002-12,IPMAT,level,all values times 0.812
+2003-01,IPB51222S,history gained,"96 early months new, starts 1959-01"
+2003-01,IPFUELS,history gained,"96 early months new, starts 1959-01"
+2003-02,USGOOD,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2003-03,HOUSTNE,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2003-03,PERMITS,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2003-04,INDPRO,level,all values times 0.9972
+2003-04,IPMANSICS,level,all values times 0.9967
+2003-04,RETAILx,level,all values times 1.004
+2003-06,USTPU,added,
+2003-06,AWHMAN,definition,"growth of settled history changed, correlation 0.90"
+2003-06,AWOTMAN,definition,"growth of settled history changed, correlation 0.76"
+2003-06,CES0600000007,definition,"growth of settled history changed, correlation 0.87"
+2003-06,CES0600000008,definition,"growth of settled history changed, correlation 0.78"
+2003-06,CES1021000001,level,all values times 0.9601
+2003-06,CES3000000008,definition,"growth of settled history changed, correlation 0.86"
+2003-06,DMANEMP,level,all values times 0.9635
+2003-06,MANEMP,level,all values times 0.9237
+2003-06,NDMANEMP,level,all values times 0.8679
+2003-06,USCONS,level,all values times 1.022
+2003-06,USFIRE,level,all values times 0.9744
+2003-06,USGOOD,level,all values times 0.946
+2003-06,USGOVT,definition,"growth of settled history changed, correlation 0.89"
+2003-06,USTRADE,level,all values times 0.6773
+2003-06,USTRADE,definition,"growth of settled history changed, correlation 0.88"
+2003-06,USWTRADE,level,all values times 0.8535
+2003-07,AMBSL,definition,"growth of settled history changed, correlation 0.79"
+2003-08,ACOGNO,definition,"growth of settled history changed, correlation 0.93"
+2003-08,AMDMNOx,level,all values times 0.9655
+2003-08,ANDENOx,level,all values times 1.003
+2003-08,BUSINVx,level,all values times 1.004
+2003-09,DTCTHFNM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2003-11,IPDMAT,level,all values times 0.9631
+2003-11,IPMAT,level,all values times 0.9618
+2003-11,IPNMAT,level,all values times 0.9851
+2003-12,CONSPI,history lost,"264 early months gone, starts 1981-01"
+2003-12,DDURRG3M086SBEA,history lost,"531 early months gone, starts 2003-04"
+2003-12,DDURRG3M086SBEA,level,all values times 1.086
+2003-12,DNDGRG3M086SBEA,history lost,"531 early months gone, starts 2003-04"
+2003-12,DNDGRG3M086SBEA,level,all values times 0.9332
+2003-12,DSERRG3M086SBEA,history lost,"531 early months gone, starts 2003-04"
+2003-12,DSERRG3M086SBEA,level,all values times 0.9011
+2003-12,PCEPI,history lost,"531 early months gone, starts 2003-04"
+2003-12,PCEPI,level,all values times 0.9305
+2003-12,RPI,history lost,"531 early months gone, starts 2003-04"
+2003-12,RPI,level,all values times 1.074
+2003-12,W875RX1,history lost,"435 early months gone, starts 2003-04"
+2003-12,W875RX1,level,all values times 1.072
+2004-01,DPCERA3M086SBEA,added,
+2004-01,CONSPI,history gained,"264 early months new, starts 1959-01"
+2004-01,DDURRG3M086SBEA,history gained,"531 early months new, starts 1959-01"
+2004-01,DNDGRG3M086SBEA,history gained,"531 early months new, starts 1959-01"
+2004-01,DSERRG3M086SBEA,history gained,"531 early months new, starts 1959-01"
+2004-01,PCEPI,history gained,"531 early months new, starts 1959-01"
+2004-01,RPI,history gained,"531 early months new, starts 1959-01"
+2004-01,W875RX1,history gained,"531 early months new, starts 1959-01"
+2004-03,DDURRG3M086SBEA,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2004-03,GS1,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2004-04,MANEMP,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2004-08,USGOVT,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2004-12,IPDCONGD,level,all values times 1.013
+2005-01,USTPU,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2005-03,BUSINVx,level,all values times 0.9963
+2005-03,ISRATIOx,level,all values times 0.9936
+2005-03,RETAILx,level,all values times 0.972
+2005-07,HOUST,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2005-08,ANDENOx,level,all values times 1.007
+2005-10,HOUSTNE,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2005-10,HOUSTW,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2005-11,INDPRO,level,all values times 0.8967
+2005-11,IPB51222S,level,all values times 0.8889
+2005-11,IPBUSEQ,level,all values times 0.9222
+2005-11,IPCONGD,level,all values times 0.9189
+2005-11,IPDCONGD,level,all values times 0.8347
+2005-11,IPDMAT,level,all values times 0.7596
+2005-11,IPFINAL,level,all values times 0.9219
+2005-11,IPFPNSS,level,all values times 0.9192
+2005-11,IPFUELS,level,all values times 0.9122
+2005-11,IPMANSICS,level,all values times 0.8882
+2005-11,IPMAT,level,all values times 0.8673
+2005-11,IPNCONGD,level,all values times 0.9561
+2005-11,IPNMAT,level,all values times 1.019
+2006-03,RETAILx,level,all values times 1.005
+2006-05,AMDMNOx,level,all values times 0.9978
+2006-05,ANDENOx,level,all values times 0.9926
+2006-07,GS10,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2006-08,USGOVT,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2006-08,USTRADE,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2006-12,IPDMAT,level,all values times 0.9791
+2006-12,IPFUELS,level,all values times 1.008
+2007-05,AMDMNOx,level,all values times 1.003
+2007-05,ANDENOx,level,all values times 1.008
+2007-06,USCONS,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2007-09,TWEXMMTH,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2007-10,UMCSENTx,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2007-11,GS5,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2008-02,NONBORRES,spike,2008-01 moved -17 times the usual step
+2008-03,DPCERA3M086SBEA,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2008-03,GS10,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2008-03,INDPRO,level,all values times 1.018
+2008-03,IPDMAT,level,all values times 1.047
+2008-03,IPMANSICS,level,all values times 1.021
+2008-03,IPMAT,level,all values times 1.026
+2008-04,NONBORRES,spike,2008-03 moved -20 times the usual step
+2008-05,AMDMNOx,level,all values times 0.9963
+2008-05,ANDENOx,level,all values times 0.9886
+2008-05,NONBORRES,spike,2008-04 moved -22 times the usual step
+2008-06,REALLN,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2008-10,NONBORRES,spike,2008-09 moved -26 times the usual step
+2008-10,TOTRESNS,spike,2008-09 moved 23 times the usual step
+2008-11,FEDFUNDS,spike,2008-10 moved -15 times the usual step
+2008-11,NONBORRES,spike,2008-10 moved -56 times the usual step
+2008-11,TOTRESNS,spike,2008-10 moved 29 times the usual step
+2008-12,AMBSL,spike,2008-11 moved 71 times the usual step
+2008-12,CP3Mx,spike,2008-11 moved -17 times the usual step
+2008-12,NONBORRES,spike,2008-10 moved -54 times the usual step
+2008-12,NONBORRES,spike,2008-11 moved 90 times the usual step
+2008-12,TOTRESNS,seasonality,"calendar month explains 33% before, 6% now"
+2008-12,TOTRESNS,spike,2008-11 moved 16 times the usual step
+2009-01,NONBORRES,spike,2008-10 moved -53 times the usual step
+2009-01,NONBORRES,spike,2008-12 moved 93 times the usual step
+2009-02,NONBORRES,spike,2009-01 moved 46 times the usual step
+2009-03,NONBORRES,spike,2009-01 moved 46 times the usual step
+2009-03,NONBORRES,spike,2009-02 moved -64 times the usual step
+2009-04,NONBORRES,spike,2008-10 moved -49 times the usual step
+2009-04,NONBORRES,spike,2009-01 moved 44 times the usual step
+2009-04,NONBORRES,spike,2009-02 moved -60 times the usual step
+2009-04,NONBORRES,spike,2009-03 moved 16 times the usual step
+2009-05,NONBORRES,spike,2009-04 moved 51 times the usual step
+2009-06,NONBORRES,spike,2009-05 moved 17 times the usual step
+2009-07,INVEST,definition,"growth of settled history changed, correlation 0.78"
+2009-07,NONBORRES,spike,2008-10 moved -42 times the usual step
+2009-07,NONBORRES,spike,2009-01 moved 37 times the usual step
+2009-07,NONBORRES,spike,2009-02 moved -51 times the usual step
+2009-07,REALLN,level,all values times 0.9821
+2009-08,CMRMTSPLx,level,all values times 1.092
+2009-08,DDURRG3M086SBEA,level,all values times 1.116
+2009-08,DNDGRG3M086SBEA,level,all values times 0.9217
+2009-08,DPCERA3M086SBEA,level,all values times 0.8539
+2009-08,DSERRG3M086SBEA,level,all values times 0.8592
+2009-08,PCEPI,level,all values times 0.8958
+2009-08,RPI,level,all values times 1.117
+2009-08,W875RX1,level,all values times 1.116
+2009-09,HOUSTW,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2009-11,USGOVT,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2010-04,UMCSENTx,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2010-05,ANDENOx,level,all values times 1.002
+2010-06,INDPRO,level,all values times 0.8897
+2010-06,IPB51222S,level,all values times 0.9443
+2010-06,IPBUSEQ,level,all values times 0.7805
+2010-06,IPCONGD,level,all values times 0.9367
+2010-06,IPDCONGD,level,all values times 0.9226
+2010-06,IPDMAT,level,all values times 0.7963
+2010-06,IPFINAL,level,all values times 0.8878
+2010-06,IPFPNSS,level,all values times 0.8936
+2010-06,IPFUELS,level,all values times 0.8721
+2010-06,IPMANSICS,level,all values times 0.8743
+2010-06,IPMAT,level,all values times 0.8848
+2010-06,IPNCONGD,level,all values times 0.9427
+2010-06,IPNMAT,level,all values times 0.9295
+2010-08,HOUSTW,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2010-08,PERMITS,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2010-09,USGOOD,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2011-03,IPDCONGD,level,all values times 1.022
+2011-08,DDURRG3M086SBEA,level,all values times 1.002
+2011-08,GS10,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2011-09,PAYEMS,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2012-03,IPFUELS,level,all values times 0.9963
+2012-04,HOUSTW,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2012-05,ANDENOx,level,all values times 0.9912
+2012-08,DSERRG3M086SBEA,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2013-05,MANEMP,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2013-06,CES1021000001,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2013-08,CMRMTSPLx,level,all values times 1.056
+2013-08,DDURRG3M086SBEA,level,all values times 1.074
+2013-08,DNDGRG3M086SBEA,level,all values times 0.9186
+2013-08,DPCERA3M086SBEA,level,all values times 0.949
+2013-08,DSERRG3M086SBEA,level,all values times 0.9297
+2013-08,PCEPI,level,all values times 0.9424
+2013-08,RPI,level,all values times 1.089
+2013-08,W875RX1,level,all values times 1.092
+2013-09,UEMPLT5,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2013-09,USCONS,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2013-12,GS5,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2014-01,HOUSTNE,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2014-04,T10YFFM,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2014-04,USGOVT,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2014-06,PPICRM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2014-09,MANEMP,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2015-01,CUSR0000SA0L2,replaced,"by CUUR0000SA0L2, growth correlation 0.87"
+2015-01,CUSR0000SAD,replaced,"by CUUR0000SAD, growth correlation 0.85"
+2015-01,SandP_indust,removed,
+2015-01,VXOCLSx,removed,
+2015-01,HWI,added,
+2015-01,HWIURATIO,added,
+2015-01,NAPM,added,
+2015-01,NAPMEI,added,
+2015-01,NAPMII,added,
+2015-01,NAPMNOI,added,
+2015-01,NAPMPI,added,
+2015-01,NAPMPRI,added,
+2015-01,NAPMSDI,added,
+2015-01,CLAIMSx,seasonality,"calendar month explains 0% before, 88% now"
+2015-01,UMCSENTx,end lost,"ended 2014-11, now 2014-07"
+2015-02,PERMIT,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2015-07,INDPRO,level,all values times 1.036
+2015-07,IPB51222S,level,all values times 1.039
+2015-07,IPBUSEQ,level,all values times 0.9649
+2015-07,IPCONGD,level,all values times 1.119
+2015-07,IPDCONGD,level,all values times 1.216
+2015-07,IPFINAL,level,all values times 1.064
+2015-07,IPFPNSS,level,all values times 1.084
+2015-07,IPFUELS,level,all values times 0.9702
+2015-07,IPMANSICS,level,all values times 1.076
+2015-07,IPMAT,level,all values times 0.98
+2015-07,IPNCONGD,level,all values times 1.091
+2015-07,IPNMAT,level,all values times 1.142
+2015-07,USGOVT,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2015-08,CLAIMSx,seasonality,"calendar month explains 88% before, 0% now"
+2015-08,CMRMTSPLx,gap,360 months missing inside
+2015-09,VXOCLSx,added,
+2015-10,T10YFFM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2015-10,USFIRE,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2015-11,PPICRM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2016-02,PERMIT,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2016-03,PPIFGS,replaced,"by WPSFD49207, growth correlation 1.00"
+2016-03,PPIFCG,replaced,"by WPSFD49502, growth correlation 1.00"
+2016-03,PPIITM,replaced,"by WPSID61, growth correlation 1.00"
+2016-03,PPICRM,replaced,"by WPSID62, growth correlation 1.00"
+2016-04,IPCONGD,level,all values times 1.013
+2016-04,IPDCONGD,level,all values times 1.011
+2016-04,IPNCONGD,level,all values times 1.013
+2016-06,NAPM,removed,
+2016-06,NAPMEI,removed,
+2016-06,NAPMII,removed,
+2016-06,NAPMNOI,removed,
+2016-06,NAPMPI,removed,
+2016-06,NAPMPRI,removed,
+2016-06,NAPMSDI,removed,
+2016-06,PPICMM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2016-06,T10YFFM,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2016-06,USTPU,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2016-08,PCEPI,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2016-10,HOUSTW,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2016-11,USGOOD,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2016-12,WPSID62,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2017-03,INDPRO,level,all values times 0.9953
+2017-03,IPBUSEQ,level,all values times 0.99
+2017-03,IPDCONGD,level,all values times 1.018
+2017-03,IPMAT,level,all values times 0.9931
+2017-04,CUUR0000SAD,replaced,"by CUSR0000SAD, growth correlation 0.83"
+2017-04,CUUR0000SA0L2,replaced,"by CUSR0000SA0L2, growth correlation 0.87"
+2017-06,HOUSTNE,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2017-06,PERMITS,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2017-09,HWI,level,all values times 47.89
+2017-09,HWI,definition,"growth of settled history changed, correlation 0.63"
+2017-09,HWIURATIO,level,all values times 47.89
+2017-09,HWIURATIO,definition,"growth of settled history changed, correlation 0.81"
+2017-11,WPSID62,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2018-03,IPBUSEQ,level,all values times 0.9758
+2018-07,CMRMTSPLx,level,all values times 1.143
+2018-07,DDURRG3M086SBEA,level,all values times 1.045
+2018-07,DNDGRG3M086SBEA,level,all values times 0.8952
+2018-07,DPCERA3M086SBEA,level,all values times 0.9488
+2018-07,DSERRG3M086SBEA,level,all values times 0.9369
+2018-07,PCEPI,level,all values times 0.939
+2018-07,RPI,level,all values times 1.066
+2018-07,W875RX1,level,all values times 1.066
+2018-08,GS5,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2019-02,USWTRADE,level,all values times 0.9926
+2019-06,USTPU,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2019-08,EXSZUSx,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2019-09,HOUSTW,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2020-01,AMBSL,replaced,"by BOGMBASE, growth correlation 0.90"
+2020-04,TWEXMMTH,replaced,"by TWEXAFEGSMTHx, growth correlation 1.00"
+2020-04,CLAIMSx,spike,2020-03 moved 64 times the usual step
+2020-04,FEDFUNDS,spike,2020-03 moved -20 times the usual step
+2020-04,GS1,spike,2020-03 moved -27 times the usual step
+2020-04,TB3MS,spike,2020-03 moved -29 times the usual step
+2020-04,TB6MS,spike,2020-03 moved -27 times the usual step
+2020-05,CLAIMSx,spike,2020-04 moved 16 times the usual step
+2020-05,FEDFUNDS,spike,2020-04 moved -59 times the usual step
+2020-05,IPDCONGD,spike,2020-04 moved -28 times the usual step
+2020-05,NONBORRES,spike,2020-04 moved 13 times the usual step
+2020-05,TB3MS,spike,2020-04 moved -14 times the usual step
+2020-05,TOTRESNS,spike,2020-04 moved 13 times the usual step
+2020-05,UEMP5TO14,spike,2020-04 moved 27 times the usual step
+2020-05,UEMPLT5,spike,2020-04 moved 21 times the usual step
+2020-05,UEMPMEAN,spike,2020-04 moved -17 times the usual step
+2020-05,UNRATE,spike,2020-04 moved 33 times the usual step
+2020-06,CLAIMSx,spike,2020-05 moved -18 times the usual step
+2020-06,CP3Mx,spike,2020-05 moved -33 times the usual step
+2020-06,HWIURATIO,spike,2020-04 moved -25 times the usual step
+2020-06,IPDCONGD,spike,2020-04 moved -32 times the usual step
+2020-06,UEMP5TO14,spike,2020-05 moved 15 times the usual step
+2020-06,UEMPLT5,spike,2020-05 moved -19 times the usual step
+2020-07,CLAIMSx,spike,2020-06 moved -13 times the usual step
+2020-07,IPDCONGD,spike,2020-04 moved -30 times the usual step
+2020-07,IPDCONGD,spike,2020-06 moved 18 times the usual step
+2020-08,UEMP15OV,spike,2020-07 moved 16 times the usual step
+2020-08,UEMP15T26,spike,2020-07 moved 13 times the usual step
+2020-08,UEMP5TO14,spike,2020-07 moved -16 times the usual step
+2020-10,T5YFFM,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2020-11,PCEPI,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2021-01,T5YFFM,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2021-01,UEMPLT5,spike,2020-04 moved 15 times the usual step
+2021-04,CLAIMSx,spike,2020-04 moved 16 times the usual step
+2021-05,INDPRO,level,all values times 0.9752
+2021-05,IPB51222S,level,all values times 0.9826
+2021-05,IPBUSEQ,level,all values times 1.023
+2021-05,IPCONGD,level,all values times 0.9741
+2021-05,IPDCONGD,level,all values times 0.8486
+2021-05,IPDMAT,level,all values times 0.971
+2021-05,IPFUELS,level,all values times 0.9031
+2021-05,IPMAT,level,all values times 0.954
+2021-05,USCONS,repeated,"newest value equals the month before, which happened in 0.0% of earlier months"
+2021-08,MZMSL,removed,
+2021-12,VXOCLSx,replaced,"by VIXCLSx, growth correlation 0.99"
+2022-04,FEDFUNDS,spike,2022-03 moved 21 times the usual step
+2023-03,IPBUSEQ,level,all values times 0.9877
+2023-03,IPDCONGD,level,all values times 1.017
+2023-09,CMRMTSPLx,level,all values times 0.9467
+2023-09,DDURRG3M086SBEA,level,all values times 1.116
+2023-09,DNDGRG3M086SBEA,level,all values times 1.028
+2023-09,DPCERA3M086SBEA,level,all values times 0.8793
+2023-09,DSERRG3M086SBEA,level,all values times 0.8964
+2023-09,PCEPI,level,all values times 0.9453
+2023-09,RPI,level,all values times 1.057
+2023-09,W875RX1,level,all values times 1.057
+2024-01,USTPU,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2024-07,PERMITW,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2024-08,UEMP15T26,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2024-09,BOGMBASE,level,all values times 0.001
+2024-10,AMDMNOx,history lost,"397 early months gone, starts 1992-02"
+2024-10,AMDMUOx,history lost,"396 early months gone, starts 1992-01"
+2024-10,ANDENOx,history lost,"288 early months gone, starts 1992-02"
+2024-11,AMDMNOx,history gained,"397 early months new, starts 1959-01"
+2024-11,AMDMUOx,history gained,"396 early months new, starts 1959-01"
+2024-11,ANDENOx,history gained,"288 early months new, starts 1968-02"
+2025-02,CONSPI,level,all values times 1000
+2025-02,NONREVSL,level,all values times 1000
+2025-04,RETAILx,level,all values times 0.97
+2025-05,BUSINVx,level,all values times 0.9909
+2025-06,UMCSENTx,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2026-09,PERMITS,repeated,"newest value equals the month before, which happened in 0.4% of earlier months"
+2026-10,HOUSTNE,repeated,"newest value equals the month before, which happened in 0.8% of earlier months"
+2026-11,INDPRO,level,all values times 0.9874
+2026-11,IPB51222S,level,all values times 0.9052
+2026-11,IPBUSEQ,level,all values times 1.086
+2026-11,IPDCONGD,level,all values times 0.9102
+2026-11,IPDMAT,level,all values times 1.022
+2026-11,IPFUELS,level,all values times 1.154
+2026-11,IPMANSICS,level,all values times 1.02
+2026-11,IPMAT,level,all values times 0.9614
+2026-11,IPNCONGD,level,all values times 1.017
